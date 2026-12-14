@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Send Household Alert</title>
+<style>
+  body { font-family: sans-serif; max-width: 30rem; margin: 2rem auto; padding: 0 1rem; }
+  textarea { width: 100%; padding: .6rem; font: inherit; 1.1rem; box-sizing: border-box; }
+  button { margin-top: .8rem; padding: .6rem 1.2rem; font-size: 1.1rem; }
+  .ok { color: #006c32; }
+</style>
+<h1>Send Household Alert</h1>
+<!--STATUS-->
+<form method="post" action="/">
+  <textarea name="msg" maxlength="256" rows="4" placeholder="Type a short message (optional)" autofocus></textarea>
+  <br>
+  <button type="submit">Send</button>
+</form>
+</html>
