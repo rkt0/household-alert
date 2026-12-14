@@ -1,0 +1,14 @@
+#!/bin/bash
+
+index_file=index.html
+
+address=$(ip route get 1.1.1.1 | grep -oP 'src \K\S+')
+
+if ! grep -qF "$address:" "$index_file"; then
+  sed -i "s/10\.0\.0\..*:/$address:/g" "$index_file"
+  git add "$index_file"
+  git commit -m 'updated local ip address'
+  git push -u origin main
+fi
+
+. household-alert.py
