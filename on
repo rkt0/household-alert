@@ -11,4 +11,4 @@ if ! grep -qF "$address:" "$index_file"; then
   git push -u origin main
 fi
 
-. household-alert.py
+./household-alert.py
